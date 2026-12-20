@@ -1,0 +1,278 @@
+
+/* IMPORTAR FUENTE ROBOTO */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&display=swap');
+
+
+/* RESET GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* CUERPO */
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #000000;
+}
+
+
+/* HEADER PRINCIPAL */
+.header {
+    width: 100%;
+    height: 58px;
+    padding: 0 15px;
+
+    display: flex;
+    align-items: center;
+
+    background-color: #000000;
+    border-bottom: 1px solid #222222;
+}
+
+
+/* LOGO Y BUSINESS */
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    flex-shrink: 0;
+}
+
+.logo {
+    width: 23px;
+    height: 23px;
+
+    object-fit: contain;
+    filter: invert(1);
+
+    display: block;
+    flex-shrink: 0;
+}
+
+.business {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+
+/* MENU DE NAVEGACION */
+.navbar {
+    margin-left: 48px;
+}
+
+.navbar ul {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+
+    list-style: none;
+}
+
+.navbar a {
+    color: #ffffff;
+    text-decoration: none;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    white-space: nowrap;
+    transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+    color: #bbbbbb;
+}
+
+
+/* BUSCADOR */
+.search {
+    margin-left: 42px;
+
+    display: flex;
+    align-items: center;
+}
+
+.search a {
+    width: 16px;
+    height: 16px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.search span {
+    width: 12px;
+    height: 12px;
+
+    border: 1.5px solid #ffffff;
+    border-radius: 50%;
+
+    position: relative;
+}
+
+.search span::after {
+    content: "";
+
+    width: 5px;
+    height: 1.5px;
+
+    background-color: #ffffff;
+
+    position: absolute;
+    right: -4px;
+    bottom: -2px;
+
+    transform: rotate(48deg);
+}
+
+
+/* CONTENEDOR DE BOTONES */
+.buttons {
+    margin-left: auto;
+
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.buttons a {
+    font-family: 'Roboto', sans-serif;
+    text-decoration: none;
+}
+
+
+/* BOTON PRUEBA OPENAI */
+.button-trial {
+    height: 40px;
+    padding: 0 20px;
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    border-radius: 30px;
+    background-color: #202020;
+
+    color: #ffffff;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    white-space: nowrap;
+    transition: background-color 0.3s ease;
+}
+
+.arrow {
+    font-size: 17px;
+    font-weight: 400;
+}
+
+.button-trial:hover {
+    background-color: #333333;
+}
+
+
+/* BOTON HABLAR CON UN EXPERTO */
+.button-expert {
+    height: 40px;
+    padding: 0 21px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 30px;
+    background-color: #ffffff;
+
+    color: #000000;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    white-space: nowrap;
+    transition: background-color 0.3s ease;
+}
+
+.button-expert:hover {
+    background-color: #dddddd;
+}
+
+
+/* RESPONSIVE TABLETS */
+@media (max-width: 1100px) {
+
+    .navbar {
+        margin-left: 25px;
+    }
+
+    .navbar ul {
+        gap: 16px;
+    }
+
+    .search {
+        margin-left: 20px;
+    }
+
+    .button-trial,
+    .button-expert {
+        padding: 0 12px;
+        font-size: 11px;
+    }
+
+}
+
+
+/* RESPONSIVE CELULARES */
+@media (max-width: 850px) {
+
+    .header {
+        height: auto;
+        min-height: 58px;
+
+        flex-wrap: wrap;
+        gap: 20px;
+
+        padding: 12px 15px;
+    }
+
+    .navbar {
+        order: 3;
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .navbar ul {
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    .search {
+        display: none;
+    }
+
+}
+
+
+/* CELULARES PEQUEÑOS */
+@media (max-width: 480px) {
+
+    .header {
+        justify-content: space-between;
+    }
+
+    .navbar ul {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .buttons {
+        width: 100%;
+        justify-content: center;
+    }
+
+}
