@@ -11,6 +11,10 @@
     box-sizing: border-box;
 }
 
+html, body {
+    overflow-x: hidden;
+}
+
 body {
     font-family: 'Roboto', sans-serif;
     background-color: #000;
@@ -239,6 +243,7 @@ body {
     text-decoration: none;
     font-size: 14px;
     font-weight: 600;
+    text-align: center;
     transition: background-color 0.2s ease;
 }
 
@@ -457,4 +462,254 @@ body {
     font-size: 13px;
     font-weight: 500;
     text-decoration: none;
+}
+
+
+/* =================================
+   RESPONSIVE
+================================= */
+
+/* --- 1. LAPTOP CHICA / TABLET HORIZONTAL (hasta 1100px) --- */
+@media (max-width: 1100px) {
+    .navbar {
+        margin-left: 24px;
+    }
+
+    .navbar ul {
+        gap: 16px;
+    }
+
+    .search {
+        margin-left: 16px;
+    }
+
+    .hero-content h1 {
+        font-size: 42px;
+    }
+
+    .solutions-container h2 {
+        font-size: 40px;
+    }
+}
+
+/* --- 2. TABLET VERTICAL (hasta 900px) --- */
+@media (max-width: 900px) {
+    .navbar {
+        display: none;
+    }
+
+    .search {
+        margin-left: auto;
+        margin-right: 16px;
+    }
+
+    .buttons {
+        margin-left: 0;
+    }
+
+    .hero {
+        padding: 40px 24px 56px;
+    }
+
+    .hero-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 32px;
+    }
+
+    .hero-content {
+        max-width: 100%;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .hero-image {
+        max-width: 100%;
+        margin-top: 0;
+    }
+
+    .solutions {
+        padding: 56px 24px;
+    }
+
+    .solutions-cards {
+        flex-direction: column;
+        max-width: 600px;
+        margin: 0 auto;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        gap: 24px;
+        text-align: center;
+    }
+}
+
+/* --- 3. CELULAR (hasta 600px) --- */
+@media (max-width: 600px) {
+    .header-container {
+        padding: 0 16px;
+    }
+
+    .business {
+        font-size: 16px;
+    }
+
+    .button-trial {
+        display: none;
+    }
+
+    .search {
+        margin-right: 12px;
+    }
+
+    .button-expert {
+        padding: 8px 14px;
+        font-size: 12px;
+    }
+
+    .hero {
+        padding: 32px 16px 48px;
+    }
+
+    .hero-content h1 {
+        font-size: 32px;
+    }
+
+    .hero-content p {
+        font-size: 15px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        width: 100%;
+        gap: 12px;
+    }
+
+    .hero-button-primary,
+    .hero-button-secondary {
+        width: 100%;
+    }
+
+    .solutions {
+        padding: 48px 16px;
+    }
+
+    .solutions-container h2 {
+        font-size: 30px;
+    }
+
+    .solutions-intro {
+        font-size: 16px;
+        margin-bottom: 32px;
+    }
+
+    .footer {
+        padding: 32px 16px;
+    }
+
+    .footer-social {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 16px;
+    }
+
+    .footer-legal {
+        flex-direction: column;
+        gap: 6px;
+    }
+}
+
+/* --- 4. CELULAR MUY PEQUEÑO (hasta 380px / 320px) --- */
+@media (max-width: 380px) {
+    .header-container {
+        padding: 0 12px;
+    }
+
+    .brand {
+        gap: 8px;
+    }
+
+    .logo {
+        width: 20px;
+        height: 20px;
+    }
+
+    .business {
+        font-size: 14px;
+    }
+
+    .search {
+        margin-right: 8px;
+    }
+
+    .button-expert {
+        padding: 7px 10px;
+        font-size: 11px;
+    }
+
+    .hero {
+        padding: 24px 12px 40px;
+    }
+
+    .hero-subtitle {
+        font-size: 14px;
+    }
+
+    .hero-content h1 {
+        font-size: 26px;
+        line-height: 1.15;
+    }
+
+    .hero-content p {
+        font-size: 14px;
+    }
+
+    .hero-button-primary,
+    .hero-button-secondary {
+        padding: 12px 14px;
+        font-size: 13px;
+    }
+
+    .solutions {
+        padding: 36px 12px;
+    }
+
+    .solutions-container h2 {
+        font-size: 24px;
+    }
+
+    .solutions-intro {
+        font-size: 14px;
+        margin-bottom: 24px;
+    }
+
+    .solution-card-content {
+        padding: 14px 14px 16px;
+    }
+
+    .solution-card-content h3 {
+        font-size: 19px;
+    }
+
+    .solution-card-content p,
+    .solution-card-content li {
+        font-size: 13px;
+    }
+
+    .footer {
+        padding: 28px 12px;
+    }
+
+    .footer-social {
+        gap: 14px;
+    }
+
+    .footer-language a {
+        padding: 10px 16px;
+        font-size: 12px;
+    }
 }
